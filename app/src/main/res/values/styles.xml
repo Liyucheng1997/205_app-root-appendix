@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="bottombarRadioButtonstyle">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:button">@null</item>
+        <item name="android:drawablePadding">0.0dp</item>
+    </style>
+    <style name="themenotitledialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="trunslatedialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@color/touming</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="titlebarbuttonstyle">
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">5.0dp</item>
+    </style>
+    <style name="titlebartextviewstyle">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:ellipsize">marquee</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:marqueeRepeatLimit">marquee_forever</item>
+    </style>
+    <style name="HttpWaitingDialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="about_textviewuser">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#9a9a9a</item>
+        <item name="android:gravity">left|center</item>
+        <item name="android:paddingTop">3.0dp</item>
+        <item name="android:paddingBottom">3.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="new_notice_textview">
+        <item name="android:textAppearance">?android:textAppearanceSmall</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">#ff2222</item>
+        <item name="android:paddingLeft">10.0dp</item>
+        <item name="android:paddingTop">5.0dp</item>
+        <item name="android:paddingRight">10.0dp</item>
+        <item name="android:paddingBottom">5.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">40.0dp</item>
+    </style>
+    <style name="common_btn">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingLeft">15.0dp</item>
+        <item name="android:paddingTop">5.0dp</item>
+        <item name="android:paddingRight">15.0dp</item>
+        <item name="android:paddingBottom">5.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="common_btn1">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingLeft">15.0dp</item>
+        <item name="android:paddingTop">5.0dp</item>
+        <item name="android:paddingRight">15.0dp</item>
+        <item name="android:paddingBottom">5.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="close_btn2">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingLeft">0.0dp</item>
+        <item name="android:paddingTop">12.0dp</item>
+        <item name="android:paddingBottom">8.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="common_btn2">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingLeft">8.0dp</item>
+        <item name="android:paddingTop">8.0dp</item>
+        <item name="android:paddingRight">8.0dp</item>
+        <item name="android:paddingBottom">8.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="common_btn3">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingLeft">5.0dp</item>
+        <item name="android:paddingTop">5.0dp</item>
+        <item name="android:paddingRight">5.0dp</item>
+        <item name="android:paddingBottom">5.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="titlebar_center_textview">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="titlebar_left_imagebutton">
+        <item name="android:background">@null</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:src">@drawable/bt_home_1</item>
+        <item name="android:layout_centerVertical">true</item>
+    </style>
+    <style name="titlebar_sound">
+        <item name="android:background">@null</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:src">@drawable/new_sound</item>
+        <item name="android:layout_centerVertical">true</item>
+    </style>
+    <style name="titlebar_addword">
+        <item name="android:background">@null</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:src">@drawable/new_add_word</item>
+        <item name="android:layout_centerVertical">true</item>
+    </style>
+    <style name="setting_btn">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">50.0dp</item>
+        <item name="android:layout_height">52.0dp</item>
+        <item name="android:layout_marginLeft">4.0dp</item>
+        <item name="android:layout_marginRight">4.0dp</item>
+        <item name="android:button">@null</item>
+    </style>
+    <style name="menubottomstyle">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="dictmenu_line">
+        <item name="android:background">#999999</item>
+        <item name="android:layout_width">220.0dp</item>
+        <item name="android:layout_height">1.0dp</item>
+    </style>
+    <style name="dictmenu_cbs">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">10.0dp</item>
+        <item name="android:layout_marginTop">6.0dp</item>
+        <item name="android:layout_marginRight">10.0dp</item>
+        <item name="android:layout_marginBottom">6.0dp</item>
+        <item name="android:button">@drawable/dictmenu_pop_cb_bt_selector</item>
+    </style>
+    <style name="dictmenu_cb" parent="@style/dictmenu_cbs">
+        <item name="android:button">@drawable/dictmenu_pop_cb_bt_selector</item>
+    </style>
+    <style name="dictmenu_cb1" parent="@style/dictmenu_cbs">
+        <item name="android:button">@drawable/dictmenu_pop_cb1_bt_selector</item>
+    </style>
+    <style name="listview">
+        <item name="android:focusable">true</item>
+        <item name="android:scrollbars">none</item>
+        <item name="android:fadingEdge">none</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:listSelector">#00000000</item>
+        <item name="android:drawSelectorOnTop">false</item>
+        <item name="android:cacheColorHint">#00000000</item>
+        <item name="android:divider">#00000000</item>
+        <item name="android:dividerHeight">0.0dp</item>
+        <item name="android:fastScrollEnabled">true</item>
+    </style>
+    <style name="wordcardrememberigmbtn">
+        <item name="android:layout_width">45.0dp</item>
+        <item name="android:layout_height">45.0dp</item>
+        <item name="android:layout_marginLeft">5.0dp</item>
+        <item name="android:layout_marginRight">5.0dp</item>
+    </style>
+    <style name="wordcardrememberbtn">
+        <item name="android:textAppearance">?android:textAppearanceButton</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">5.0dp</item>
+        <item name="android:layout_marginRight">5.0dp</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="wordcardrememberbtn1">
+        <item name="android:textAppearance">?android:textAppearanceButton</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="wordcardknow">
+        <item name="android:textAppearance">?android:textAppearance</item>
+        <item name="android:textColor">#444444</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">#ffffff</item>
+        <item name="android:padding">5.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">3</item>
+        <item name="android:minLines">3</item>
+    </style>
+    <style name="wordcardmoreradiobutton">
+        <item name="android:textAppearance">?android:textAppearance</item>
+        <item name="android:textColor">#555555</item>
+        <item name="android:gravity">left|center</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:button">@drawable/dictmenu_pop_cb_bt_selector</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="setting_textview">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:gravity">left|center</item>
+        <item name="android:background">@drawable/setting_colorll_bg</item>
+        <item name="android:paddingLeft">12.0dp</item>
+        <item name="android:paddingTop">6.0dp</item>
+        <item name="android:paddingRight">12.0dp</item>
+        <item name="android:paddingBottom">6.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">10.0dp</item>
+        <item name="android:layout_marginTop">10.0dp</item>
+        <item name="android:layout_marginRight">10.0dp</item>
+        <item name="android:drawableRight">@drawable/to_right</item>
+    </style>
+    <style name="etyma_textview">
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">10.0dp</item>
+        <item name="android:layout_marginTop">6.0dp</item>
+        <item name="android:layout_marginRight">10.0dp</item>
+        <item name="android:layout_marginBottom">20.0dp</item>
+    </style>
+    <style name="netbooklib">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">@drawable/netbooklib_rb_tc_selector</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/netbooklib_rb_bg_selector</item>
+        <item name="android:padding">8.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:button">@null</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="netbooklibdown_textview1">
+        <item name="android:textAppearance">?android:textAppearance</item>
+        <item name="android:textColor">#9a9a9a</item>
+        <item name="android:gravity">left|center</item>
+        <item name="android:paddingTop">3.0dp</item>
+        <item name="android:paddingBottom">3.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="netbooklibdown_textview2">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:gravity">left|center</item>
+        <item name="android:paddingLeft">10.0dp</item>
+        <item name="android:paddingTop">3.0dp</item>
+        <item name="android:paddingBottom">3.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="wordcardexam_radiogroup">
+        <item name="android:gravity">left|center</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:padding">5.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="wordcardexam_radiobutton">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">@drawable/wordcardexam_rb_tc_selector</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/wordcardexam_rb_bg_selector</item>
+        <item name="android:paddingLeft">10.0dp</item>
+        <item name="android:paddingTop">6.0dp</item>
+        <item name="android:paddingRight">10.0dp</item>
+        <item name="android:paddingBottom">6.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:button">@null</item>
+        <item name="android:minEms">2</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="wordcardexam_btn">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingLeft">5.0dp</item>
+        <item name="android:paddingTop">5.0dp</item>
+        <item name="android:paddingRight">5.0dp</item>
+        <item name="android:paddingBottom">5.0dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="wordnote_iv_w">50.0dp</dimen>
+    <dimen name="indicator_right_padding">10.0dp</dimen>
+    <dimen name="indicator_corner_radius">12.0dp</dimen>
+    <dimen name="indicator_internal_padding">4.0dp</dimen>
+    <dimen name="header_footer_left_right_padding">24.0dp</dimen>
+    <dimen name="header_footer_top_bottom_padding">12.0dp</dimen>
+    <dimen name="netbooklibdown_h">160.0dp</dimen>
+    <dimen name="netbooklibdown_w">130.0dp</dimen>
+</resources>

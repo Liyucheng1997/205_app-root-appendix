@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/background" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/titlebar_imgbtn_tv_btn" />
+    <ExpandableListView android:id="@id/ExpandableListView1" android:layout_weight="1.0" style="@style/listview" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="#ffffff" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/button1" android:layout_marginRight="8.0dp" android:text="刷题记录" style="@style/common_btn3" />
+        <Button android:id="@id/button2" android:layout_marginLeft="8.0dp" android:text="错题本" style="@style/common_btn3" />
+    </LinearLayout>
+</LinearLayout>

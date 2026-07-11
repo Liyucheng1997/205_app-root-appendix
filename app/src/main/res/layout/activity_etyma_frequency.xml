@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/background" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/titlebar_imgbtn_tv_btn" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp">
+        <CheckBox android:textColor="#000000" android:id="@id/cbRoot1" android:text="高1" android:layout_below="@id/View00" android:layout_alignParentTop="true" style="@style/dictmenu_cb" />
+        <CheckBox android:textColor="#000000" android:id="@id/cbRoot2" android:text="高2" android:layout_below="@id/View00" android:layout_alignParentTop="true" style="@style/dictmenu_cb" />
+        <CheckBox android:textColor="#000000" android:id="@id/cbRoot3" android:text="高3" android:layout_below="@id/View00" android:layout_alignParentTop="true" style="@style/dictmenu_cb" />
+        <CheckBox android:textColor="#000000" android:id="@id/cbPrefix" android:text="前缀" android:layout_below="@id/View00" android:layout_alignParentTop="true" style="@style/dictmenu_cb" />
+        <CheckBox android:textColor="#000000" android:id="@id/cbPostfix" android:text="后缀" android:layout_below="@id/View00" android:layout_alignParentTop="true" style="@style/dictmenu_cb" />
+    </LinearLayout>
+    <ListView android:id="@id/ListView1" style="@style/listview" />
+</LinearLayout>

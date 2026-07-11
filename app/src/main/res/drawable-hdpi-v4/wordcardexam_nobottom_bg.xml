@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <stroke android:width="1.0dp" android:color="#00777777" />
+        </shape>
+    </item>
+    <item android:left="1.0dp" android:top="1.0dp" android:right="1.0dp">
+        <shape>
+            <stroke android:width="1.0dp" android:color="#44777777" />
+        </shape>
+    </item>
+    <item android:left="2.0dp" android:top="2.0dp" android:right="2.0dp">
+        <shape>
+            <stroke android:width="1.0dp" android:color="#88777777" />
+        </shape>
+    </item>
+    <item android:left="3.0dp" android:top="3.0dp" android:right="3.0dp">
+        <shape>
+            <stroke android:width="1.0dp" android:color="#cc777777" />
+        </shape>
+    </item>
+    <item android:left="4.0dp" android:top="4.0dp" android:right="4.0dp">
+        <shape>
+            <stroke android:width="1.0dp" android:color="#ff777777" />
+        </shape>
+    </item>
+    <item android:left="5.0dp" android:top="5.0dp" android:right="5.0dp">
+        <shape>
+            <solid android:color="#000000" />
+            <stroke android:width="1.0dp" android:color="#000000" />
+        </shape>
+    </item>
+    <item android:left="6.0dp" android:top="6.0dp" android:right="6.0dp">
+        <shape>
+            <solid android:color="#ffffff" />
+            <padding android:left="6.0dp" android:top="6.0dp" android:right="6.0dp" />
+        </shape>
+    </item>
+</layer-list>

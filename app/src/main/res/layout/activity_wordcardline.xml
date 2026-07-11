@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/background" android:background="#e8e8e8" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/titlebar_imgbtn_tv_btn" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/LinearLayout1" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include android:id="@id/TextView1" layout="@layout/layout_wordcardlinetv" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/LinearLayout2" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include android:id="@id/TextView2" layout="@layout/layout_wordcardlinetv" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

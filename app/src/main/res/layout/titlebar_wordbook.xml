@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/titlebar_bg" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/titlebar_center" android:text="生词本" android:layout_centerInParent="true" style="@style/titlebar_center_textview" />
+    <ImageButton android:id="@id/titlebar_left" android:src="@drawable/word_select" android:layout_alignParentLeft="true" style="@style/titlebar_left_imagebutton" />
+    <ImageButton android:id="@id/titlebar_right" android:visibility="gone" android:layout_marginLeft="20.0dp" android:src="@drawable/word_delete" android:layout_toRightOf="@id/titlebar_left" style="@style/titlebar_left_imagebutton" />
+    <ImageButton android:id="@id/ImageButton1" android:src="@drawable/top_right_seach" android:layout_alignParentRight="true" style="@style/titlebar_left_imagebutton" />
+</RelativeLayout>

@@ -1,0 +1,3 @@
+rootProject.name = '词根词缀字典'
+
+include 'app'

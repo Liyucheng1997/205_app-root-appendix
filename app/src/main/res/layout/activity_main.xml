@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="#ffffff" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.android.ui.MyViewPager android:id="@id/viewpage" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <RadioGroup android:orientation="horizontal" android:id="@id/RGTabBar" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/RadioButton01" android:background="@drawable/main_dict_rb_bg_selector" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" style="@style/bottombarRadioButtonstyle" />
+            <View android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/RadioButton02" android:background="@drawable/main_etyma_rb_bg_selector" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" style="@style/bottombarRadioButtonstyle" />
+            <View android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/RadioButton03" android:background="@drawable/main_word_rb_bg_selector" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" style="@style/bottombarRadioButtonstyle" />
+            <View android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/RadioButtonbj" android:background="@drawable/main_rem_rb_bg_selector" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" style="@style/bottombarRadioButtonstyle" />
+            <View android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/RadioButton04" android:background="@drawable/main_setting_rb_bg_selector" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" style="@style/bottombarRadioButtonstyle" />
+            <View android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+        </RadioGroup>
+    </LinearLayout>
+    <TextView android:id="@id/textViewNotice" android:visibility="invisible" android:text="有新消息查看..." style="@style/new_notice_textview" />
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/background" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/titlebar_imgbtn_tv_btn" />
+    <EditText android:id="@id/editText1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:hint="笔记内容" android:maxLines="20" android:minLines="10" android:inputType="textMultiLine" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/buttonImg" android:background="#ffffff" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:src="@drawable/addnote" android:scaleType="center" />
+        <CheckBox android:textColor="#000000" android:id="@id/checkBox1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:checked="true" android:text="公开" />
+        <Button android:id="@id/button1" android:layout_width="match_parent" android:layout_margin="15.0dp" android:text="  发    布  " style="@style/common_btn" />
+    </LinearLayout>
+</LinearLayout>

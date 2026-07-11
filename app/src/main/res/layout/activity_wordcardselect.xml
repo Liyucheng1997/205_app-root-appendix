@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/background" android:background="#e8e8e8" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/titlebar_imgbtn_tv_btn" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="left|center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textAppearance="?android:textAppearanceLarge" android:textStyle="bold" android:textColor="#000000" android:id="@id/textView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Medium Text" />
+            <TextView android:textAppearance="?android:textAppearance" android:textColor="#555555" android:id="@id/textView2" android:layout_width="match_parent" android:layout_height="match_parent" android:text="Medium Text" />
+        </LinearLayout>
+        <ImageButton android:id="@id/button1" android:background="@drawable/a_3" style="@style/wordcardrememberigmbtn" />
+        <ImageButton android:id="@id/button2" android:background="@drawable/a_4" style="@style/wordcardrememberigmbtn" />
+        <ImageButton android:id="@id/button3" android:background="@drawable/a_5" style="@style/wordcardrememberigmbtn" />
+    </LinearLayout>
+    <ScrollView android:gravity="center" android:orientation="vertical" android:id="@id/ScrollView" android:scrollbars="none" android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="match_parent" android:cacheColorHint="#00000000" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center|top" android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textAppearance="?android:textAppearance" android:textColor="#000000" android:gravity="left|top" android:id="@id/TextViewa" android:background="#eeeeee" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="Medium Text" android:maxLines="5" android:lines="3" android:minLines="3" />
+            <TextView android:textAppearance="?android:textAppearance" android:textColor="#000000" android:gravity="left|top" android:id="@id/TextViewb" android:background="#eeeeee" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="Medium Text" android:maxLines="5" android:lines="3" android:minLines="3" />
+            <TextView android:textAppearance="?android:textAppearance" android:textColor="#000000" android:gravity="left|top" android:id="@id/TextViewc" android:background="#eeeeee" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="Medium Text" android:maxLines="5" android:lines="3" android:minLines="3" />
+            <TextView android:textAppearance="?android:textAppearance" android:textColor="#000000" android:gravity="left|top" android:id="@id/TextViewd" android:background="#eeeeee" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="Medium Text" android:maxLines="5" android:lines="3" android:minLines="3" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="#000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="进度" />
+        <ProgressBar android:id="@id/progressBar1" android:layout_width="match_parent" android:layout_height="10.0dp" android:layout_weight="1.0" style="?android:attr/progressBarStyleHorizontal" />
+        <TextView android:textColor="#000000" android:id="@id/TextView3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="1/100" />
+    </LinearLayout>
+</LinearLayout>

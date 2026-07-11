@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_titlebar" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+        <View android:background="#00ff00" android:layout_width="23.0dp" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:layout_toLeftOf="@id/textView1" android:layout_alignTop="@id/textView1" android:layout_alignBottom="@id/textView1" />
+        <TextView android:textColor="#000000" android:id="@id/textView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="使用数量" android:includeFontPadding="false" android:layout_toLeftOf="@id/View" />
+        <View android:id="@id/View" android:layout_width="15.0dp" android:layout_height="0.0dp" android:layout_centerInParent="true" />
+        <View android:id="@id/View1" android:background="#0000ff" android:layout_width="23.0dp" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:layout_toRightOf="@id/View" android:layout_alignTop="@id/textView1" android:layout_alignBottom="@id/textView1" />
+        <TextView android:textColor="#000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="全部数量" android:includeFontPadding="false" android:layout_toRightOf="@id/View1" />
+    </RelativeLayout>
+    <ScrollView android:background="@drawable/bilitu_background" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/LinearLayoutBLT" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/background" android:background="#e8e8e8" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/titlebar_imgbtn_tv_btn" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/bkView1" android:background="#ffffff" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="#000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="选择范围" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <CheckBox android:id="@id/CheckBox0" android:checked="true" android:text="全部" style="@style/wordcardmoreradiobutton" />
+            <CheckBox android:id="@id/CheckBox1" android:text="生词" style="@style/wordcardmoreradiobutton" />
+            <CheckBox android:id="@id/CheckBox2" android:text="熟词" style="@style/wordcardmoreradiobutton" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <CheckBox android:id="@id/CheckBox3" android:text="最新背诵" style="@style/wordcardmoreradiobutton" />
+            <CheckBox android:id="@id/CheckBox4" android:text="最新生词" style="@style/wordcardmoreradiobutton" />
+        </LinearLayout>
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" />
+        <RadioGroup android:orientation="horizontal" android:id="@id/radioGroup1" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@id/radio0" android:checked="true" android:text="正序" style="@style/wordcardmoreradiobutton" />
+            <RadioButton android:id="@id/radio1" android:text="逆序" style="@style/wordcardmoreradiobutton" />
+            <RadioButton android:id="@id/radio2" android:text="随机" style="@style/wordcardmoreradiobutton" />
+        </RadioGroup>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/bkView2" android:background="#ffffff" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="#000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="选择方式" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <CheckBox android:id="@id/CheckBox5" android:checked="true" android:text="汉译单选" style="@style/wordcardmoreradiobutton" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <CheckBox android:id="@id/CheckBox6" android:text="英汉连线" style="@style/wordcardmoreradiobutton" />
+            <CheckBox android:id="@id/CheckBox7" android:text="汉英连线" style="@style/wordcardmoreradiobutton" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <CheckBox android:id="@id/CheckBox8" android:text="听写单词" style="@style/wordcardmoreradiobutton" />
+            <CheckBox android:id="@id/CheckBox9" android:text="单词背句" style="@style/wordcardmoreradiobutton" />
+        </LinearLayout>
+    </LinearLayout>
+    <Button android:id="@id/button1" android:layout_width="match_parent" android:layout_margin="10.0dp" android:text="开    始" style="@style/common_btn" />
+    <TextView android:textAppearance="?android:textAppearance" android:textColor="#555555" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:text="复习范围是全部学习过的单词，没有按照记忆曲线进行。" />
+</LinearLayout>

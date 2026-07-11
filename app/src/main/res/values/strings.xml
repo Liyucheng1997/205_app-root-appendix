@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pull_to_refresh_pull_label">Pull to refresh…</string>
+    <string name="pull_to_refresh_release_label">Release to refresh…</string>
+    <string name="pull_to_refresh_refreshing_label">Loading…</string>
+    <string name="pull_to_refresh_from_bottom_pull_label">@string/pull_to_refresh_pull_label</string>
+    <string name="pull_to_refresh_from_bottom_release_label">@string/pull_to_refresh_release_label</string>
+    <string name="pull_to_refresh_from_bottom_refreshing_label">@string/pull_to_refresh_refreshing_label</string>
+    <string name="app_name">词根词缀字典</string>
+    <string name="bookpop_size">字体</string>
+    <string name="bookpop_light">亮度</string>
+    <string name="bookpop_card">书签</string>
+    <string name="bookpop_send">跳转</string>
+    <string name="suggestion_word">词根词缀记忆字典目前已分解超过7w个单词,而且分解工作还在进行中,背单词里面的例句如果您发现有问题，也请告诉我，我会及时验证并更新到下一个版本,谢谢！</string>
+    <string name="suggestion_default">提示：我是词根词缀记忆字典的开发者高伟东，有问题请留言，也可以加我微信，谢谢！</string>
+</resources>

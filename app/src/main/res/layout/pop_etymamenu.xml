@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ff000000" android:paddingLeft="15.0dp" android:paddingTop="5.0dp" android:paddingRight="15.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/View00" android:layout_width="150.0dp" style="@style/dictmenu_line" />
+    <CheckBox android:id="@id/checkBoxHidePrefix" android:text="显示词缀" android:layout_below="@id/View00" android:layout_alignParentTop="true" style="@style/dictmenu_cb" />
+    <View android:id="@id/View1" android:layout_width="150.0dp" android:layout_below="@id/checkBoxHidePrefix" style="@style/dictmenu_line" />
+    <CheckBox android:id="@id/checkBoxHideMeaning" android:text="显示含义" android:layout_below="@id/View1" style="@style/dictmenu_cb" />
+    <View android:id="@id/View2" android:layout_width="150.0dp" android:layout_below="@id/checkBoxHideMeaning" style="@style/dictmenu_line" />
+    <TextView android:id="@id/TextViewFreq" android:text="词根词频" android:layout_below="@id/View2" style="@style/etyma_textview" />
+</RelativeLayout>

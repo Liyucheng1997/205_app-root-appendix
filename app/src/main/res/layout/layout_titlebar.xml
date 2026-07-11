@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/titlebarbackground" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:gravity="center_vertical" android:id="@id/ButtonTitleBarLeft" android:background="@drawable/titlebarleftbuttonselector" android:paddingLeft="15.0dp" android:paddingTop="5.0dp" android:paddingRight="10.0dp" android:paddingBottom="5.0dp" android:visibility="invisible" android:text="返回" android:layout_alignParentLeft="true" style="@style/titlebarbuttonstyle" />
+    <FrameLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.android.ui.MarqueeText android:id="@id/MarqueeTextTitleBarCenter" android:visibility="gone" style="@style/titlebartextviewstyle" />
+        <ImageView android:gravity="center" android:id="@id/ImageViewTitleBarCenter" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@null" />
+    </FrameLayout>
+    <Button android:id="@id/ButtonTitleBarRight" android:background="@drawable/titlebarrightbuttonselector" android:paddingLeft="10.0dp" android:paddingTop="5.0dp" android:paddingRight="10.0dp" android:paddingBottom="5.0dp" android:visibility="invisible" android:text="确定" android:layout_alignParentRight="true" style="@style/titlebarbuttonstyle" />
+</RelativeLayout>

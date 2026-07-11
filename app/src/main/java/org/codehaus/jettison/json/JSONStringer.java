@@ -1,0 +1,17 @@
+package org.codehaus.jettison.json;
+
+import java.io.StringWriter;
+
+/* JADX INFO: loaded from: classes.dex */
+public class JSONStringer extends JSONWriter {
+    public JSONStringer() {
+        super(new StringWriter());
+    }
+
+    public String toString() {
+        if (this.f2679a == 'd') {
+            return this.f2680b.toString();
+        }
+        return null;
+    }
+}

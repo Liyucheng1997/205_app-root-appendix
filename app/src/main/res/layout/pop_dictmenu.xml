@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ff000000" android:paddingLeft="15.0dp" android:paddingTop="5.0dp" android:paddingRight="15.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/View00" style="@style/dictmenu_line" />
+    <CheckBox android:id="@id/checkBoxxszych" android:text="显示专业词汇" android:layout_below="@id/View00" android:layout_alignParentTop="true" style="@style/dictmenu_cb" />
+    <View android:id="@id/View1" android:layout_width="180.0dp" android:layout_below="@id/checkBoxxszych" style="@style/dictmenu_line" />
+    <CheckBox android:id="@id/checkBoxxscz" android:text="显示词组" android:layout_below="@id/View1" style="@style/dictmenu_cb" />
+    <View android:id="@id/View2" android:layout_width="180.0dp" android:layout_below="@id/checkBoxxscz" style="@style/dictmenu_line" />
+    <CheckBox android:id="@id/checkBoxzxsksch" android:text="只显示考试词汇" android:layout_below="@id/View2" style="@style/dictmenu_cb" />
+    <TableLayout android:id="@id/TableLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_below="@id/checkBoxzxsksch" android:layout_alignParentLeft="true">
+        <TableRow>
+            <CheckBox android:id="@id/checkBoxgk" android:text="高考" style="@style/dictmenu_cb1" />
+            <CheckBox android:id="@id/checkBoxlj111111111" android:visibility="invisible" android:text="六级" style="@style/dictmenu_cb1" />
+        </TableRow>
+        <TableRow>
+            <CheckBox android:id="@id/checkBoxsj" android:text="四级" style="@style/dictmenu_cb1" />
+            <CheckBox android:id="@id/checkBoxlj" android:text="六级" style="@style/dictmenu_cb1" />
+        </TableRow>
+        <TableRow>
+            <CheckBox android:id="@id/checkBoxzs" android:text="专四" style="@style/dictmenu_cb1" />
+            <CheckBox android:id="@id/checkBoxzb" android:text="专八" style="@style/dictmenu_cb1" />
+        </TableRow>
+        <TableRow>
+            <CheckBox android:id="@id/checkBoxky" android:text="考研" style="@style/dictmenu_cb1" />
+            <CheckBox android:id="@id/checkBoxys" android:text="雅思" style="@style/dictmenu_cb1" />
+        </TableRow>
+        <TableRow>
+            <CheckBox android:id="@id/checkBoxtf" android:text="托福" style="@style/dictmenu_cb1" />
+            <CheckBox android:id="@id/checkBoxgre" android:text="GRE" style="@style/dictmenu_cb1" />
+        </TableRow>
+    </TableLayout>
+    <View android:id="@id/View4" android:layout_below="@id/TableLayout" style="@style/dictmenu_line" />
+    <CheckBox android:id="@id/checkBoxnxjs" android:text="逆序检索" android:layout_below="@id/View4" style="@style/dictmenu_cb" />
+    <View android:id="@id/View3" android:layout_below="@id/checkBoxnxjs" style="@style/dictmenu_line" />
+    <CheckBox android:id="@id/checkBoxxshy" android:text="显示含义" android:layout_below="@id/View3" style="@style/dictmenu_cb" />
+    <View android:id="@id/View31" android:layout_below="@id/checkBoxxshy" style="@style/dictmenu_line" />
+    <CheckBox android:id="@id/checkBoxeyes" android:text="护眼模式" android:layout_below="@id/View31" style="@style/dictmenu_cb" />
+</RelativeLayout>

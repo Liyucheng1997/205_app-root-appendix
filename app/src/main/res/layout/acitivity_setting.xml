@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/titlebar_imgbtn_tv_btn" />
+    <Button android:id="@id/button1" android:layout_width="match_parent" android:layout_margin="20.0dp" android:text=" 登    录 " style="@style/common_btn" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/relativeLayout1" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp">
+        <ImageView android:id="@id/imageView1" android:background="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:stretchColumns="*" android:shrinkColumns="*">
+            <TableRow android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:id="@id/textViewName" android:layout_span="2" style="@style/about_textviewuser" />
+            </TableRow>
+            <TableRow android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textColor="#0f56ca" android:id="@id/textViewsignup" android:text="签    到" style="@style/about_textviewuser" />
+                <TextView android:textColor="#0f56ca" android:id="@id/textViewScore" android:text="积    分" style="@style/about_textviewuser" />
+            </TableRow>
+            <TableRow android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textColor="#0f56ca" android:id="@id/textViewRepass" android:text="修改密码" style="@style/about_textviewuser" />
+                <TextView android:textColor="#0f56ca" android:id="@id/textViewLogout" android:text="退出登录" style="@style/about_textviewuser" />
+            </TableRow>
+        </TableLayout>
+    </LinearLayout>
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:id="@id/TextViewchzt" android:text="词汇杂谈" style="@style/setting_textview" />
+            <TextView android:id="@id/TextViewgrammer" android:text="语  法" style="@style/setting_textview" />
+            <View android:layout_width="0.0dp" android:layout_height="22.0dp" />
+            <TextView android:id="@id/TextViewtz" android:text="系统通知" style="@style/setting_textview" />
+            <View android:layout_width="0.0dp" android:layout_height="22.0dp" />
+            <TextView android:id="@id/TextViewwordcard" android:text="单词笔记" style="@style/setting_textview" />
+            <TextView android:id="@id/TextViewmynote" android:text="我的笔记" style="@style/setting_textview" />
+            <View android:layout_width="0.0dp" android:layout_height="22.0dp" />
+            <TextView android:textColor="#ff0000" android:id="@id/TextViewmytyc" android:text="加载离线字典库" style="@style/setting_textview" />
+            <View android:layout_width="0.0dp" android:layout_height="22.0dp" />
+            <TextView android:id="@id/BtClearHis" android:text="清空查询历史" style="@style/setting_textview" />
+            <TextView android:id="@id/BtClearBook" android:text="清空生词本" style="@style/setting_textview" />
+            <TextView android:id="@id/BtnDownloadclear" android:text="清空常用词离线语音包" style="@style/setting_textview" />
+            <TextView android:id="@id/BtnDAutoRead" android:text="背单词自动发音" style="@style/setting_textview" />
+            <TextView android:id="@id/BtnLoadPicture" android:text="加载图片" style="@style/setting_textview" />
+            <TextView android:id="@id/BtnAutoAddWord" android:text="查词时自动加入生词本" style="@style/setting_textview" />
+            <View android:layout_width="0.0dp" android:layout_height="22.0dp" />
+            <TextView android:id="@id/share" android:text="**导入历史数据（背单词，生词本）" style="@style/setting_textview" />
+            <TextView android:id="@id/yjjy" android:text="意见与建议" style="@style/setting_textview" />
+            <TextView android:id="@id/faq" android:text="常见问题列表" style="@style/setting_textview" />
+            <TextView android:id="@id/aboutauthor" android:text="关于作者" style="@style/setting_textview" />
+            <View android:layout_width="0.0dp" android:layout_height="22.0dp" />
+            <TextView android:background="@null" android:text="设置皮肤颜色" style="@style/setting_textview" />
+            <HorizontalScrollView android:background="@drawable/setting_colorll_bg" android:padding="8.0dp" android:scrollbars="none" android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:drawSelectorOnTop="false" android:cacheColorHint="#00000000">
+                <RadioGroup android:gravity="center" android:orientation="horizontal" android:id="@id/RadioGroup01" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <RadioButton android:id="@id/btSkin1" android:background="@color/list_divider_1" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin2" android:background="@color/list_divider_2" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin3" android:background="@color/list_divider_3" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin4" android:background="@color/list_divider_4" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin5" android:background="@color/list_divider_5" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin6" android:background="@color/list_divider_6" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin7" android:background="@color/list_divider_7" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin8" android:background="@color/list_divider_8" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin9" android:background="@color/list_divider_9" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin10" android:background="@color/list_divider_10" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin11" android:background="@color/list_divider_11" style="@style/setting_btn" />
+                    <RadioButton android:id="@id/btSkin12" android:background="@color/list_divider_12" style="@style/setting_btn" />
+                </RadioGroup>
+            </HorizontalScrollView>
+            <TextView android:textAppearance="?android:textAppearance" android:textColor="#000000" android:id="@id/Readme" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="30.0dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/background" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/titlebar_imgbtn_tv_btn" />
+    <RadioGroup android:orientation="horizontal" android:id="@id/radioGroup1" android:background="#ffffff" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RadioButton android:id="@id/radio0" android:checked="true" android:text="双语" style="@style/netbooklib" />
+        <RadioButton android:id="@id/radio1" android:text="原版" style="@style/netbooklib" />
+        <RadioButton android:id="@id/radio2" android:text="简写" style="@style/netbooklib" />
+    </RadioGroup>
+    <ListView android:id="@id/ListView1" style="@style/listview" />
+</LinearLayout>

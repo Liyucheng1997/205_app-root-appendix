@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/background" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/titlebar_imgbtn_tv_btn" />
+    <RelativeLayout android:id="@id/relativeLayout1" android:background="#b9c2c1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+        <ScrollView android:id="@id/scrollView1" android:background="@drawable/wordcardexam_notop_bg" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_alignParentTop="true">
+            <TextView android:textAppearance="?android:textAppearance" android:textColor="#000000" android:id="@id/textView1" android:background="@null" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="1" android:textIsSelectable="true" />
+        </ScrollView>
+        <TextView android:textAppearance="?android:textAppearance" android:textColor="#000000" android:gravity="center" android:id="@id/textView2" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="滑动或点击" android:singleLine="true" android:drawablePadding="5.0dp" android:layout_below="@id/scrollView1" android:layout_centerHorizontal="true" android:drawableEnd="@drawable/sxdj" />
+        <ScrollView android:id="@id/scrollView2" android:background="@drawable/wordcardexam_nobottom_bg" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_below="@id/textView2" android:layout_alignParentBottom="true">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textAppearance="?android:textAppearance" android:textColor="#000000" android:id="@id/textView3" android:background="@drawable/wordcardexam_tv_bottomline_bg" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="1" />
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/linearLayout1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+                <TextView android:textAppearance="?android:textAppearance" android:textColor="#000000" android:id="@id/textView4" android:background="@drawable/wordcardexam_tv_topline_bg" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="1" />
+            </LinearLayout>
+        </ScrollView>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/linearLayout2" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <HorizontalScrollView android:id="@id/horizontalScrollView1" android:scrollbars="none" android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:cacheColorHint="#00000000" android:layout_weight="1.0">
+            <RadioGroup android:id="@id/radioGroup1" style="@style/wordcardexam_radiogroup" />
+        </HorizontalScrollView>
+        <Button android:id="@id/button1" android:layout_marginRight="6.0dp" android:text="交卷 >" style="@style/wordcardexam_btn" />
+    </LinearLayout>
+</LinearLayout>

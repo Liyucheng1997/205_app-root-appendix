@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/background" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/titlebar_imgbtn_tv_imgbtn" />
+    <RadioGroup android:gravity="center" android:orientation="horizontal" android:id="@id/radioGroup1" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RadioButton android:textColor="#000000" android:gravity="center" android:id="@id/radio0" android:background="@drawable/wordnote_rb_bg_selector" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:checked="true" android:button="@null" android:text="系统" android:layout_weight="1.0" />
+        <RadioButton android:textColor="#000000" android:gravity="center" android:id="@id/radio1" android:background="@drawable/wordnote_rb_bg_selector" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:button="@null" android:text="我的" android:layout_weight="1.0" />
+    </RadioGroup>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ListView android:id="@id/listView1" style="@style/listview" />
+        <ListView android:id="@id/listView2" style="@style/listview" />
+    </FrameLayout>
+</LinearLayout>

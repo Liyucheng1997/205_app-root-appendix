@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/LinearLayout01" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:padding="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <CheckBox android:id="@id/CheckBox01" android:focusable="false" android:visibility="gone" android:clickable="false" android:duplicateParentState="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="18.0dp" android:textColor="#000000" android:id="@id/TextView01" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="标题" />
+    </LinearLayout>
+    <TextView android:textSize="15.0dp" android:textColor="#333333" android:id="@id/TextView02" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginBottom="5.0dp" android:text="描述" />
+</LinearLayout>
