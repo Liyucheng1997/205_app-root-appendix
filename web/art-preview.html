@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>意象小画预览</title>
+<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/app.css">
+<style>html,body{overflow:auto;height:auto}body{padding:20px}.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cell{background:var(--panel);border-radius:16px;padding:10px;box-shadow:var(--shadow-card);display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;text-align:center}
+.cell .art{width:120px;height:120px}.cell b{font-size:14px}.cell small{color:var(--text-3)}h2{margin:18px 0 10px}</style></head>
+<body><div id="out">加载中…</div>
+<script type="module">
+// 用法: art-preview.html            全部
+//       art-preview.html?f=roots     只看 js/art/roots.js
+//       art-preview.html?ids=r1,r2   只看指定 id；  &dark=1 深色
+const q = new URLSearchParams(location.search);
+if (q.get('dark')) document.documentElement.dataset.theme = 'dark';
+const index = await fetch('data/book/index.json').then(r => r.json());
+const byId = new Map(index.map(m => [m.id, m]));
+const out = document.getElementById('out'); out.innerHTML = '';
+for (const f of (q.get('f') ? [q.get('f')] : ['roots', 'affixes'])) {
+  let mod; try { mod = await import(`./js/art/${f}.js?t=${Date.now()}`); } catch (e) { out.insertAdjacentHTML('beforeend', `<p>${f}.js 还没有或有语法错误：${e.message}</p>`); continue; }
+  let ids = Object.keys(mod.ART); if (q.get('ids')) ids = ids.filter(i => q.get('ids').split(',').includes(i));
+  out.insertAdjacentHTML('beforeend', `<h2>${f} · ${ids.length}</h2><div class="sheet">` + ids.map(id => { const m = byId.get(id) || {}; const a = mod.ART[id];
+    return `<div class="cell"><span class="art"><svg viewBox="0 0 120 120">${a.svg}</svg></span><b>${id} ${m.title || ''}</b><span>${m.en || ''} ${m.zh || ''}</span><small>${a.alt || ''}</small></div>`; }).join('') + '</div>');
+}
+</script></body></html>
