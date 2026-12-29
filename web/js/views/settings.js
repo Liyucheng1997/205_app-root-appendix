@@ -29,7 +29,7 @@ export async function render(el) {
         <span>书中带拆解的单词</span><b class="tabular">${c.words.length}</b>
         <span>词典</span><b class="tabular">${meta ? `${meta.words} 词条 · ${meta.split} 个有拆解 · ${meta.roots} 个词根词缀` : '未生成'}</b>
       </div>
-      <p class="muted small">讲解、例句和练习出自李平武《英语词根与单词的说文解字》《英语词缀与英语派生词》（外语教学与研究出版社）；词典、词源树和词源说明出自「词根词缀字典」APP（开发者高伟东）。这些内容的版权属于各自的作者和出版社，本页面只供自己在本机学习使用，请不要公开发布。</p>
+      <p class="muted small">讲解、例句和练习出自李平武《英语词根与单词的说文解字》《英语词缀与英语派生词》（外语教学与研究出版社）。词典、词源树和词源说明出自「词根词缀字典」APP（开发者高伟东）。这些内容的版权属于各自的作者和出版社，转载或另行发布前请取得相应授权。</p>
     </section></div>`;
   const paint = () => { for (const b of el.querySelectorAll('#theme button')) b.classList.toggle('active', b.dataset.t === (store.theme || 'auto')); };
   $('#theme', el).onclick = (ev) => { const b = ev.target.closest('button'); if (b) { store.setTheme(b.dataset.t); paint(); } };

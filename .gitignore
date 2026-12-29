@@ -16,9 +16,11 @@ build/
 *.txt
 !proguard-rules.pro
 
-# 书籍与词典数据（受版权保护的内容，只在本机使用，不进仓库）
+# 原始书籍和解码中间文件留在本机，仅跟踪网站使用的两组数据
 *.epub
-web/data/
+web/data/*
+!web/data/book/
+!web/data/dict/
 
 # Python 缓存
 __pycache__/
